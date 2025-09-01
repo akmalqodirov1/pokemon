@@ -1,0 +1,101 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+
+body {
+    background-color: #212529;
+}
+
+.navbar{
+    display: flex;
+    margin: 0 auto;
+    width: 1296px;
+    height: 46px;
+    margin-top: 48px;
+    gap: 10px;
+}
+
+header{
+    margin: 0 auto;
+    width: 1296px;
+    text-align: center;
+}
+
+.box{
+    width: 250px;
+    height: 380px;
+    background-color: #FFFF00;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 10px;
+}
+
+.box img {
+    width: 100px;
+    height: 107px;
+}
+
+.title {
+    font-weight: 900;
+    font-size: 20px;
+}
+.text{
+    padding: 10px 5px;
+    background-color: #C4E4FF;
+    border-radius: 20px;
+}
+.count-text {
+    width: 124px;
+    font-weight: 700;
+    font-size: 16px;
+}
+.textRed{
+    color: #80007C;
+    font-size: 14px;
+    font-weight: 900;
+}
+#products-list{
+    display: flex;
+    flex-wrap: wrap;
+    width: 1296px;
+    justify-content: space-around;
+    margin: 0 auto;
+    gap: 10px;
+    margin-top: 20px;
+}
+#searchInput{
+    width: 210px;
+    height: 36px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid;
+}
+#all{
+    width: 210px;
+    height: 36px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid;
+}
+#sort{
+    width: 210px;
+    height: 36px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid;
+}
+#btn{
+    width: 210px;
+    height: 36px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid #198754;
+    color: white;
+    background-color: #198754;
+}
